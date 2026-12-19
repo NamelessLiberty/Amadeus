@@ -1,0 +1,12 @@
+services:
+  amadeus:
+    container_name: amadeus
+    build:
+      context: .
+      dockerfile: Dockerfile
+    env_file:
+      - .env.amadeus
+    ports:
+      - "10001:10001"
+      - "11001:11001"
+    restart: unless-stopped

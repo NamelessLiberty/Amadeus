@@ -1,0 +1,21 @@
+{
+  "name": "Amadeus",
+  "version": "0.1.0",
+  "description": "Self hosted end-to-end encrypted cloud storage",
+  "infisical": {
+    "env": "dev",
+    "path": "/amadeus",
+    "projectId": "386edf84-b9b2-4ca4-adfb-41dc7d8ad039"
+  },
+  "next": {
+    "enabled": true,
+    "port": 10001
+  },
+  "elysia": {
+    "enabled": true,
+    "port": 11001
+  },
+  "lib": {
+    "publish": false
+  }
+}

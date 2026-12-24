@@ -1,0 +1,9 @@
+{
+  "amadeus": {
+    "settings": {
+      "title": "Amadeus Ayarları",
+      "description": "Amadeus için tercihleri yapılandırın.",
+      "empty": "Henüz Amadeus uygulamasına özgü ayar yapılandırılmadı."
+    }
+  }
+}

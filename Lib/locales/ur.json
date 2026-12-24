@@ -1,0 +1,9 @@
+{
+  "amadeus": {
+    "settings": {
+      "title": "Amadeus کی ترتیبات",
+      "description": "Amadeus کے لیے ترجیحات ترتیب دیں۔",
+      "empty": "ابھی تک Amadeus کے لیے کوئی مخصوص ترتیبات ترتیب نہیں دی گئیں۔"
+    }
+  }
+}

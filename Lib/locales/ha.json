@@ -1,0 +1,9 @@
+{
+  "amadeus": {
+    "settings": {
+      "title": "Saitunan Amadeus",
+      "description": "Saita zaɓuɓɓuka don Amadeus.",
+      "empty": "Ba a saita saitunan Amadeus na musamman ba tukuna."
+    }
+  }
+}

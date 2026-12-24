@@ -1,0 +1,9 @@
+{
+  "amadeus": {
+    "settings": {
+      "title": "Agordoj de Amadeus",
+      "description": "Agordu preferojn por Amadeus.",
+      "empty": "Neniuj specifaj agordoj por Amadeus ankoraŭ estas agorditaj."
+    }
+  }
+}

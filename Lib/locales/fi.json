@@ -1,0 +1,9 @@
+{
+  "amadeus": {
+    "settings": {
+      "title": "Sovelluksen Amadeus asetukset",
+      "description": "Määritä sovelluksen Amadeus asetukset.",
+      "empty": "Sovellukselle Amadeus ei ole vielä määritetty omia asetuksia."
+    }
+  }
+}

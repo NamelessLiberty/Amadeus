@@ -1,0 +1,9 @@
+{
+  "amadeus": {
+    "settings": {
+      "title": "Nastavení Amadeus",
+      "description": "Upravte předvolby pro Amadeus.",
+      "empty": "Pro Amadeus zatím nejsou nastaveny žádné specifické volby."
+    }
+  }
+}

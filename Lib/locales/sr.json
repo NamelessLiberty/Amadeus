@@ -1,0 +1,9 @@
+{
+  "amadeus": {
+    "settings": {
+      "title": "Podešavanja za Amadeus",
+      "description": "Konfigurišite podešavanja za Amadeus.",
+      "empty": "Još uvek nisu konfigurisana specifična podešavanja za Amadeus."
+    }
+  }
+}

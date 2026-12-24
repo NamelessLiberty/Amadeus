@@ -1,0 +1,9 @@
+{
+  "amadeus": {
+    "settings": {
+      "title": "Amadeus सेटिंग्स",
+      "description": "Amadeus खातिर पसंद सेट करीं।",
+      "empty": "अखनी ले Amadeus से जुड़ल कवनो खास सेटिंग सेट नइखे कइल गइल।"
+    }
+  }
+}

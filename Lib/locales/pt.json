@@ -1,0 +1,9 @@
+{
+  "amadeus": {
+    "settings": {
+      "title": "Configurações de Amadeus",
+      "description": "Configure as preferências para Amadeus.",
+      "empty": "Nenhuma configuração específica de Amadeus configurada ainda."
+    }
+  }
+}

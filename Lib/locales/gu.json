@@ -1,0 +1,9 @@
+{
+  "amadeus": {
+    "settings": {
+      "title": "Amadeus સેટિંગ્સ",
+      "description": "Amadeus માટે પસંદગીઓ ગોઠવો.",
+      "empty": "હજી સુધી Amadeus માટે કોઈ ખાસ સેટિંગ્સ ગોઠવવામાં આવી નથી."
+    }
+  }
+}

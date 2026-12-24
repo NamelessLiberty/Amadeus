@@ -1,0 +1,9 @@
+{
+  "amadeus": {
+    "settings": {
+      "title": "Cài đặt Amadeus",
+      "description": "Cấu hình tùy chọn cho Amadeus.",
+      "empty": "Chưa cấu hình cài đặt riêng cho Amadeus."
+    }
+  }
+}

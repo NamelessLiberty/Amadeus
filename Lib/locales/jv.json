@@ -1,0 +1,9 @@
+{
+  "amadeus": {
+    "settings": {
+      "title": "Setelan Amadeus",
+      "description": "Atur preferensi kanggo Amadeus.",
+      "empty": "Durung ana setelan khusus Amadeus sing diatur."
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "amadeus": {
+    "settings": {
+      "title": "تنظیمات Amadeus",
+      "description": "تنظیم ترجیحات برای Amadeus.",
+      "empty": "هنوز تنظیمات اختصاصی برای Amadeus پیکربندی نشده است."
+    }
+  }
+}

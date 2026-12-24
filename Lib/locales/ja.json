@@ -1,0 +1,9 @@
+{
+  "amadeus": {
+    "settings": {
+      "title": "Amadeus の設定",
+      "description": "Amadeus の環境設定を構成します。",
+      "empty": "Amadeus 固有の設定はまだ構成されていません。"
+    }
+  }
+}

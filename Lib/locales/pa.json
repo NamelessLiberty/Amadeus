@@ -1,0 +1,9 @@
+{
+  "amadeus": {
+    "settings": {
+      "title": "Amadeus ਸੈਟਿੰਗਾਂ",
+      "description": "Amadeus ਲਈ ਤਰਜੀਹਾਂ ਕੌਂਫਿਗਰ ਕਰੋ।",
+      "empty": "ਅਜੇ ਤੱਕ ਕੋਈ Amadeus-ਵਿਸ਼ੇਸ਼ ਸੈਟਿੰਗਾਂ ਕੌਂਫਿਗਰ ਨਹੀਂ ਕੀਤੀਆਂ ਗਈਆਂ।"
+    }
+  }
+}

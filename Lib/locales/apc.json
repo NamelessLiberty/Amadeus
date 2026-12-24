@@ -1,0 +1,9 @@
+{
+  "amadeus": {
+    "settings": {
+      "title": "إعدادات Amadeus",
+      "description": "اضبط تفضيلات Amadeus.",
+      "empty": "ما في إعدادات خاصة بـ Amadeus مضبوطة لهلأ."
+    }
+  }
+}

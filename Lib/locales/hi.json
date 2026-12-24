@@ -1,0 +1,9 @@
+{
+  "amadeus": {
+    "settings": {
+      "title": "Amadeus सेटिंग्स",
+      "description": "Amadeus के लिए प्राथमिकताएं कॉन्फ़िगर करें।",
+      "empty": "अभी तक Amadeus-विशिष्ट कोई सेटिंग कॉन्फ़िगर नहीं की गई है।"
+    }
+  }
+}

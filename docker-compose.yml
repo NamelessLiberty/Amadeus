@@ -7,8 +7,9 @@ services:
     env_file:
       - .env.amadeus
     volumes:
-      - ./amadeus.json:/app/amadeus.json
+      - ./amadeus.json:/app/amadeus.json:ro
     ports:
-      - "10001:10001"
-      - "11001:11001"
+      # Bound to loopback; use a reverse proxy on the host or shared network for external access.
+      - "127.0.0.1:10001:10001"
+      - "127.0.0.1:11001:11001"
     restart: unless-stopped

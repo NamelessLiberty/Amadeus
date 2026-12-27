@@ -5,7 +5,7 @@ services:
       context: .
       dockerfile: Dockerfile
     env_file:
-      - .env.amadeus
+      - Elysia/.env
     volumes:
       - ./amadeus.json:/app/amadeus.json:ro
     ports:

@@ -1,6 +1,6 @@
 services:
   amadeus:
-    container_name: amadeus
+    container_name: ${COMPOSE_CONTAINER_PREFIX:-}amadeus
     build:
       context: .
       dockerfile: Dockerfile
